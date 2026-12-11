@@ -1,0 +1,4 @@
+theme: jekyll-theme-primer
+lang: de
+title: Call Analysis using Latent Space Representation
+description: Vorhersage der Kundenzufriedenheit aus Text und Audio von Servicegesprächen
